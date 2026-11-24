@@ -17,6 +17,7 @@
     "primary" : false,
     "slug" : "skincare-sets"
   } ],
+  "content" : "",
   "contentBlock" : null,
   "contentsAmount" : "330",
   "countryIso" : "DE",
@@ -180,8 +181,10 @@
     "unitContents" : "g",
     "usp" : "product.CBH.usp"
   } ],
+  "imageId" : 4996,
   "imperialQuantity" : null,
   "infoColor" : null,
+  "information" : "",
   "ingredientInformation" : null,
   "isFreshCosmeticsProduct" : false,
   "isMerchandise" : false,
@@ -193,6 +196,7 @@
     "mediaId" : 4996,
     "mediaType" : "image"
   } ],
+  "moreInformationContent" : "",
   "nemBackgroundColor" : null,
   "notifyMeActive" : false,
   "partnerOnly" : false,
@@ -232,10 +236,27 @@
     }
   },
   "pricePerUnitEnabled" : true,
+  "productEntityType" : "product",
   "purchasePossible" : true,
   "searchable" : true,
   "secondHeadline" : "",
-  "setContents" : [ ],
+  "setContents" : [ {
+    "amount" : 1,
+    "freeOfCharge" : false,
+    "matchcode" : "BRM"
+  }, {
+    "amount" : 1,
+    "freeOfCharge" : false,
+    "matchcode" : "BGS"
+  }, {
+    "amount" : 1,
+    "freeOfCharge" : false,
+    "matchcode" : "BHS"
+  }, {
+    "amount" : 1,
+    "freeOfCharge" : false,
+    "matchcode" : "BCL"
+  } ],
   "shortDescription" : "product.BP2.shortDescription",
   "showLegalFootnote" : false,
   "showOnSpecialOffer" : 2,

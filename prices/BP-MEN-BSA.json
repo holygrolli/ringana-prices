@@ -17,6 +17,7 @@
     "primary" : false,
     "slug" : "skincare-sets"
   } ],
+  "content" : "",
   "contentBlock" : null,
   "contentsAmount" : "180",
   "countryIso" : "DE",
@@ -94,35 +95,35 @@
     "priceInformation" : {
       "base" : {
         "amount" : 1000,
-        "brutto" : 125.6,
-        "gross" : 125.6,
-        "grossPartner" : 125.6,
+        "brutto" : 100.4,
+        "gross" : 100.4,
+        "grossPartner" : 100.4,
         "net" : null,
         "netPartner" : null,
         "unit" : "ml",
         "unitId" : 827
       },
       "customer" : {
-        "brutto" : 15.7,
-        "bruttoWithoutDiscount" : null,
-        "discountPercentage" : null,
-        "discountUntil" : null,
-        "gross" : 15.7,
-        "grossWithoutDiscount" : null,
+        "brutto" : 12.56,
+        "bruttoWithoutDiscount" : 15.7,
+        "discountPercentage" : 20,
+        "discountUntil" : "2026-12-09T22:59:59Z",
+        "gross" : 12.56,
+        "grossWithoutDiscount" : 15.7,
         "net" : null,
         "netWithoutDiscount" : null,
-        "provisionPoints" : 8.9
+        "provisionPoints" : 6.41
       },
       "partner" : {
-        "brutto" : 15.7,
-        "bruttoWithoutDiscount" : null,
-        "discountPercentage" : null,
-        "discountUntil" : null,
-        "gross" : 15.7,
-        "grossWithoutDiscount" : null,
+        "brutto" : 12.56,
+        "bruttoWithoutDiscount" : 15.7,
+        "discountPercentage" : 20,
+        "discountUntil" : "2026-12-09T22:59:59Z",
+        "gross" : 12.56,
+        "grossWithoutDiscount" : 15.7,
         "net" : null,
         "netWithoutDiscount" : null,
-        "provisionPoints" : 8.9
+        "provisionPoints" : 6.41
       }
     },
     "pricePerUnitEnabled" : true,
@@ -180,8 +181,10 @@
     "unitContents" : "ml",
     "usp" : "product.BDB.usp"
   } ],
+  "imageId" : 7075,
   "imperialQuantity" : null,
   "infoColor" : null,
+  "information" : "",
   "ingredientInformation" : null,
   "isFreshCosmeticsProduct" : false,
   "isMerchandise" : false,
@@ -193,6 +196,7 @@
     "mediaId" : 7075,
     "mediaType" : "image"
   } ],
+  "moreInformationContent" : "",
   "nemBackgroundColor" : null,
   "notifyMeActive" : false,
   "partnerOnly" : false,
@@ -232,10 +236,23 @@
     }
   },
   "pricePerUnitEnabled" : true,
+  "productEntityType" : "product",
   "purchasePossible" : true,
   "searchable" : true,
   "secondHeadline" : "",
-  "setContents" : [ ],
+  "setContents" : [ {
+    "amount" : 1,
+    "freeOfCharge" : false,
+    "matchcode" : "BRM"
+  }, {
+    "amount" : 1,
+    "freeOfCharge" : false,
+    "matchcode" : "BSA"
+  }, {
+    "amount" : 1,
+    "freeOfCharge" : false,
+    "matchcode" : "BMF"
+  } ],
   "shortDescription" : "product.BP-MEN-BSA.shortDescription",
   "showLegalFootnote" : false,
   "showOnSpecialOffer" : 2,
