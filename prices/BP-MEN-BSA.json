@@ -240,19 +240,7 @@
   "purchasePossible" : true,
   "searchable" : true,
   "secondHeadline" : "",
-  "setContents" : [ {
-    "amount" : 1,
-    "freeOfCharge" : false,
-    "matchcode" : "BRM"
-  }, {
-    "amount" : 1,
-    "freeOfCharge" : false,
-    "matchcode" : "BSA"
-  }, {
-    "amount" : 1,
-    "freeOfCharge" : false,
-    "matchcode" : "BMF"
-  } ],
+  "setContents" : [ ],
   "shortDescription" : "product.BP-MEN-BSA.shortDescription",
   "showLegalFootnote" : false,
   "showOnSpecialOffer" : 2,
