@@ -76,7 +76,7 @@
       }
     },
     "pricePerUnitEnabled" : true,
-    "purchasePossible" : true,
+    "purchasePossible" : false,
     "slug" : "fresh-overnight-face-treatment",
     "title" : "FRESH overnight face treatment",
     "unitContents" : "ml",
